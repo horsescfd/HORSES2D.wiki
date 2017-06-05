@@ -1,1 +1,1 @@
-# Welcome to HORSES
+# Welcome to HORSES2D!
